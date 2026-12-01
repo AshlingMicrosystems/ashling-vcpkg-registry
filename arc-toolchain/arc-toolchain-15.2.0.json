@@ -13,7 +13,7 @@
     "windows": {
       "install": {
         "unzip": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/arc-toolchain/arc-toolchain-win-x86_64-15.2.0.zip",
-        "sha256": "9D6CA76D56C3F52865C259AC66658783030AE4CEEFC8D0646F34BADD9E610C8B",
+        "sha256": "EDF30923410524C7D99ACE23D6F30AFE3FDCF521E82773AF57D425F2C434FEF6",
         "strip": 1
       },
       "exports": {
@@ -30,7 +30,7 @@
     "linux": {
       "install": {
         "untar": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/arc-toolchain/arc-toolchain-linux-x86_64-15.2.0.tar.gz",
-        "sha256": "EA8BE93D2FA9A49810221DE59FC899C27B0D5772FE52A160C89D99F40834F222",
+        "sha256": "7A2ED828EDC0B43BDAF6E954303AF2883A6EAABA49A83BE61B20386B88947243",
         "strip": 1
       },
       "exports": {
