@@ -2,7 +2,7 @@
   "id": "sdks/ashling/arc-v-sdk",
   "version": "26.4.0",
   "summary": "Ashling SDK for MIPS ARC-V",
-  "options": [ "family:MIPS" ],
+  "options": [ "family:MIPS", "test" ],
   "description": "Build and debug embedded applications for MIPS ARC-V (RISC-V) processors. Compile with the GNU toolchain for MIPS ARC-V and debug on target hardware through Ashling debug probes with the Ashling RISC-V GDB server.",
   "contacts": {
     "Ashling": {
@@ -14,7 +14,7 @@
     {
       "kind": "artifact",
       "name": "ashling",
-      "location": "https://github.com/AshlingMicrosystems/ashling-vcpkg-registry/archive/refs/heads/add-mips-atlas-and-arc-sdks.zip"
+      "location": "https://github.com/AshlingMicrosystems/ashling-vcpkg-registry/archive/refs/heads/main.zip"
     }
   ],
   "requires": {
