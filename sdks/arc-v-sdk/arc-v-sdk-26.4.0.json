@@ -3,7 +3,7 @@
   "version": "26.4.0",
   "summary": "Ashling SDK for MIPS ARC-V",
   "options": [ "family:MIPS", "test" ],
-  "description": "Build and debug embedded applications for MIPS ARC-V (RISC-V) processors. Compile with the GNU toolchain for MIPS ARC-V and debug on target hardware through Ashling debug probes with the Ashling RISC-V GDB server.",
+  "description": "Build and debug embedded applications for MIPS ARC-V (RISC-V) processors. Compile with the GNU toolchain for MIPS ARC-V and debug on target hardware through Ashling debug probes with the Ashling RISC-V GDB server for MIPS ARC-V, and get started quickly from the included riscv-picojpeg example project.",
   "contacts": {
     "Ashling": {
       "email": "support@ashling.com",
@@ -19,10 +19,11 @@
   ],
   "requires": {
     "ashling:compilers/ashling/arc-v-toolchain": "15.2.0",
-    "ashling:debuggers/ashling/gdbserver-riscv": "26.4.1",
+    "ashling:debuggers/ashling/gdbserver-riscv-arc-v": "26.4.1",
     "ashling:tools/ashling/license-activator": "26.3.0",
     "ashling:tools/ashling/cli": "26.4.1",
     "ashling:tools/ashling/build-tools": "3.27.7",
+    "ashling:examples/ashling/arc-v-sdk-examples": "1.0.0",
     "ashling:drivers/ashling/opella-ld": "1.0.0",
     "ashling:drivers/ashling/opella-xd": "1.0.0",
     "ashling:drivers/ashling/vitra-xs": "1.0.0",
