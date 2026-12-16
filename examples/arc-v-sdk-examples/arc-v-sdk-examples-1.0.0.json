@@ -1,0 +1,28 @@
+{
+  "id": "examples/ashling/arc-v-sdk-examples",
+  "version": "1.0.0",
+  "summary": "Ashling ARC-V SDK example projects",
+  "description": "CMake example projects to build with the GNU toolchain for MIPS ARC-V and debug with the Ashling SDK for MIPS ARC-V.",
+  "contacts": {
+    "Ashling": {
+      "email": "support@ashling.com",
+      "role": "publisher"
+    }
+  },
+  "demands": {
+    "windows": {
+      "install": {
+        "unzip": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/examples/arc-v-sdk/examples.zip",
+        "sha256": "F59CC02B6571A31B683DFA67077C7E11C8F8945831BEE460D20D84B30B343C62",
+        "strip": 1
+      }
+    },
+    "linux": {
+      "install": {
+        "unzip": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/examples/arc-v-sdk/examples.zip",
+        "sha256": "F59CC02B6571A31B683DFA67077C7E11C8F8945831BEE460D20D84B30B343C62",
+        "strip": 1
+      }
+    }
+  }
+}
