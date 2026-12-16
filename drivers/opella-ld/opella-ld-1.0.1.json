@@ -1,0 +1,21 @@
+{
+  "id": "drivers/ashling/opella-ld",
+  "version": "1.0.1",
+  "summary": "Ashling Opella-LD USB driver",
+  "description": "Windows USB driver for the Ashling Opella-LD debug probe.",
+  "contacts": {
+    "Ashling": {
+      "email": "support@ashling.com",
+      "role": "publisher"
+    }
+  },
+  "demands": {
+    "windows": {
+      "install": {
+        "unzip": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/drivers/opella-ld/opella-ld-win-x86_64-1.0.1.zip",
+        "sha256": "C3F4279A35A7D3313CEC0C550133CC40DC24EB52DDC8AB4B7E9DF298C8C840AC",
+        "strip": 1
+      }
+    }
+  }
+}
