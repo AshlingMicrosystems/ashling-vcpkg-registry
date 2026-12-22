@@ -1,0 +1,48 @@
+{
+  "id": "compilers/ashling/arc-v-toolchain",
+  "version": "15.2.0",
+  "summary": "GNU Toolchain for MIPS ARC-V",
+  "description": "GNU toolchain for MIPS ARC-V (RISC-V) processors, arc-2026.03 release: GCC 15.2.0 and GDB, bare metal, Newlib, little endian.",
+  "contacts": {
+    "Ashling": {
+      "email": "support@ashling.com",
+      "role": "publisher"
+    }
+  },
+  "demands": {
+    "windows": {
+      "install": {
+        "untar": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/arc-v-toolchain/arc-v-toolchain-win-x86_64-15.2.0.tar.xz",
+        "sha256": "1AADAA6FDF68DF3391240990A8791B7F32576EF0212CF54FF6FE9C0E4433D6CE",
+        "strip": 1
+      },
+      "exports": {
+        "paths": {
+          "PATH": "bin"
+        },
+        "tools": {
+          "GCC_TOOLCHAIN_15_2_0": "./bin",
+          "riscv64-snps-elf-gcc": "bin/riscv64-snps-elf-gcc.exe",
+          "riscv64-snps-elf-gdb": "bin/riscv64-snps-elf-gdb.exe"
+        }
+      }
+    },
+    "linux": {
+      "install": {
+        "untar": "https://ashling-1.s3.eu-west-1.amazonaws.com/vcpkg-artifacts/arc-v-toolchain/arc-v-toolchain-linux-x86_64-15.2.0.tar.xz",
+        "sha256": "7BD5A9089E77BE0A2F547BC2384B6B872D9B40DE385A8E769D8F1E432FE20ED8",
+        "strip": 1
+      },
+      "exports": {
+        "paths": {
+          "PATH": "bin"
+        },
+        "tools": {
+          "GCC_TOOLCHAIN_15_2_0": "./bin",
+          "riscv64-snps-elf-gcc": "bin/riscv64-snps-elf-gcc",
+          "riscv64-snps-elf-gdb": "bin/riscv64-snps-elf-gdb"
+        }
+      }
+    }
+  }
+}
